@@ -12,6 +12,7 @@ title : 現在OrthrosでログインできるSP
 * [GakuNin Federated Computing Services at NII (trial)](https://jupyter.cs.rcos.nii.ac.jp/)
 * [GakuNin RDM](https://support.rdm.nii.ac.jp/)  
     * 所属機関がOrthrosで利用申請をしている場合のみ利用可
+* [KEK認証プロキシ](https://crc-auth.kek.jp/realms/federation/account/)  
 * [meatmail](https://meatmail.nii.ac.jp/)
 * NII研究クラウド
     * [研究クラウド(abc)](https://abc.ecloud.nii.ac.jp/)
